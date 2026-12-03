@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lotinha 25 para 19 Trincas em 28 Jogos</title>
+<style>
+:root{--rosa:#d81b8a;--rosa-esc:#7a0a4d;--rosa-fundo:#b5127a;--ouro:#ffd21f;--ouro-esc:#e69a00;--verde:#1fae5c;--verde-esc:#0b5a1e;--verm:#d6101c;--acerto:#22c55e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:radial-gradient(circle at 20% 0,#ff4fb0,var(--rosa-fundo) 45%,#6d0a47);background-attachment:fixed;color:#fff;min-height:100vh;padding-bottom:40px}
+.wrap{max-width:760px;margin:0 auto;padding:14px}
+.imp{font-family:Impact,'Arial Black',sans-serif;text-transform:uppercase;font-style:italic;-webkit-text-stroke:2px #3a0020;paint-order:stroke fill;text-shadow:0 4px 0 #3a0020}
+.ouro{background:linear-gradient(#fff4a0,var(--ouro) 55%,var(--ouro-esc));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;-webkit-text-stroke:0;filter:drop-shadow(0 3px 0 #3a0020) drop-shadow(0 0 2px #3a0020)}
+.hero{display:grid;grid-template-columns:47% 1fr;gap:10px;align-items:center;margin-bottom:14px}
+.bemvindo{grid-column:1/-1;text-align:center;font-size:clamp(2.4rem,12vw,4.4rem);line-height:1;margin:6px 0}
+.esq{text-align:center}
+.phone{width:100%;margin:0 auto;border:4px solid #222;border-radius:20px;background:linear-gradient(#ff7cc4,#c2186f);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;font-weight:800;box-shadow:0 8px 18px rgba(0,0,0,.4);padding:10px 7px 12px}
+.phone .rg{margin-top:8px;width:100%;display:flex;flex-direction:column;gap:6px}
+.phone .rg div{background:rgba(58,0,32,.55);border:1px solid var(--ouro);border-radius:8px;padding:5px 6px;font-size:clamp(.5rem,2.4vw,.74rem);line-height:1.25;text-align:center;color:#fff}
+.phone .t{font-size:clamp(.6rem,3vw,.95rem);color:var(--ouro);text-shadow:0 1px 0 #3a0020;line-height:1.1}
+.saco{font-size:clamp(3rem,16vw,5.5rem);line-height:1;margin-top:6px;filter:drop-shadow(0 4px 4px rgba(0,0,0,.4))}
+.dir{display:flex;flex-direction:column;gap:9px;min-width:0}
+.pill{border-radius:40px;border:3px solid var(--ouro);text-align:center;padding:6px 10px;box-shadow:0 5px 12px rgba(0,0,0,.35)}
+.nome{background:#fff;color:#111;font-size:clamp(1.3rem,7vw,2.3rem);font-weight:900;font-style:italic;font-family:Impact,'Arial Black',sans-serif;line-height:1.05}
+.zap{background:linear-gradient(var(--verde),var(--verde-esc));display:flex;align-items:center;justify-content:center;gap:8px;font-weight:900;font-size:clamp(.7rem,3.5vw,1.6rem);text-decoration:none;color:#fff;white-space:nowrap}
+.zap i{font-style:normal;background:#25d366;border-radius:50%;width:1.7em;height:1.7em;display:inline-flex;align-items:center;justify-content:center;border:2px solid #fff;font-size:.95em}
+.vlabel{background:linear-gradient(#fff3a0,var(--ouro));color:#3a0020;font-weight:900;font-size:clamp(.75rem,3.6vw,1.2rem);border-radius:14px 14px 0 0;padding:4px;text-align:center;border:3px solid var(--ouro);border-bottom:0;margin-bottom:-9px}
+.vbox{background:linear-gradient(#ff2a2a,var(--verm) 50%,#8f0610);border:3px solid var(--ouro);border-radius:18px;text-align:center;padding:6px 6px 8px;box-shadow:0 6px 14px rgba(0,0,0,.4)}
+.vbox .u{font-size:clamp(1.3rem,7vw,2.5rem);color:#fff;line-height:1}
+.vbox .v{font-size:clamp(2rem,11vw,4.2rem);line-height:1}
+.app{grid-column:1/-1;background:linear-gradient(#c93bd0,#7a1c9c);border-color:#e9a6ff;font-weight:800;font-size:clamp(.8rem,3.8vw,1.15rem)}
+.app b{display:block;font-family:Impact,'Arial Black',sans-serif;font-style:italic;font-size:clamp(1.15rem,6vw,2rem);color:var(--ouro);text-shadow:0 2px 0 #3a0020;line-height:1.1}
+nav{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+nav button{background:rgba(60,0,40,.6);color:#fff;border:2px solid var(--ouro);padding:9px 15px;border-radius:999px;font-weight:800;font-size:.85rem;cursor:pointer}
+nav button.on{background:linear-gradient(#ffe45c,var(--ouro-esc));color:#3a0020}
+.view{display:none}.view.on{display:block}
+.card{background:rgba(50,0,34,.7);border:2px solid rgba(255,210,31,.5);border-radius:16px;padding:16px;margin-bottom:16px}
+.card h2{margin:0 0 4px;font-size:1.1rem;color:var(--ouro)}
+.sub{font-size:.82rem;color:#ffd7ea;margin-bottom:12px}
+.slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:8px;margin-bottom:12px}
+.slot{border:2px solid var(--c);background:rgba(0,0,0,.25);border-radius:12px;padding:7px;cursor:pointer;text-align:center}
+.slot.act{background:color-mix(in srgb,var(--c) 40%,transparent);box-shadow:0 0 0 3px #fff}
+.slot .ti{font-size:.68rem;font-weight:800;margin-bottom:5px;display:flex;gap:5px;align-items:center;justify-content:center}
+.slot .dt{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.slot .ch{display:flex;gap:4px;justify-content:center}
+.ch span{width:26px;height:26px;border-radius:50%;border:2px dashed rgba(255,255,255,.4);display:flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:800}
+.ch span.f{background:var(--c);border:2px solid #fff;color:#1a0a14}
+.slot.fixo{grid-column:1/-1;max-width:260px;justify-self:center;width:100%}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;max-width:380px;margin:0 auto}
+.n{aspect-ratio:1;border-radius:50%;border:2px solid rgba(255,255,255,.5);background:rgba(255,255,255,.1);color:#fff;font-weight:800;font-size:1.05rem;cursor:pointer}
+.n.u{background:var(--c);color:#1a0a14;border-color:#fff}
+.n.acerto{background:var(--acerto);border-color:#fff;color:#04240f}
+.aviso{margin-top:12px;font-size:.82rem;padding:8px 10px;border-radius:8px;text-align:center}
+.aviso.ok{background:rgba(34,197,94,.18);color:#9bf0b9;border:1px solid rgba(34,197,94,.4)}
+.aviso.pen{background:rgba(255,210,31,.15);color:#ffe98a;border:1px solid rgba(255,210,31,.4)}
+.btns{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.btn{background:linear-gradient(#ffe45c,var(--ouro-esc));color:#3a0020;border:0;padding:12px 22px;border-radius:26px;font-weight:900;font-size:1rem;cursor:pointer;box-shadow:0 4px 0 #8a5a00}
+.btn.sec{background:transparent;color:#fff;border:2px solid var(--ouro);box-shadow:none}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.cfg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.campo{background:rgba(0,0,0,.3);border:1px solid var(--ouro);border-radius:10px;padding:8px 10px}
+.campo label{display:block;font-size:.7rem;color:#ffd7ea;margin-bottom:3px}
+.campo input{width:100%;background:transparent;border:0;color:var(--ouro);font-size:1.05rem;font-weight:800}
+.resumo{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:16px}
+.item{background:linear-gradient(160deg,#8a1450,#5b0a33);border-radius:12px;padding:12px;text-align:center;border:1px solid var(--ouro)}
+.item .v{font-size:1.25rem;font-weight:900}
+.item .l{font-size:.66rem;color:#f3d3e2;text-transform:uppercase;margin-top:2px}
+table{width:100%;border-collapse:collapse;font-size:.76rem}
+th,td{padding:6px 4px;border-bottom:1px solid rgba(255,255,255,.15);text-align:center}
+th{color:#ffd7ea;font-size:.68rem;text-transform:uppercase}
+td.nj{color:var(--ouro);font-weight:900}
+tr.pr{background:rgba(34,197,94,.25)}
+.chip{display:inline-block;min-width:21px;padding:2px 3px;margin:1px;border-radius:5px;font-size:.7rem;font-weight:800;color:#1a0a14}
+.chip.m{outline:2px solid #fff}
+.pt{display:inline-block;padding:2px 8px;border-radius:999px;font-weight:800;font-size:.72rem;background:rgba(255,255,255,.12)}
+.pt.p15{background:var(--acerto);color:#04240f}
+.lista{background:rgba(0,0,0,.35);border-radius:10px;padding:12px;max-height:480px;overflow:auto;font-family:'Courier New',monospace;font-size:.82rem;line-height:1.7;white-space:pre;color:#ffe3f0}
+.lista b{color:#ff9dc4;margin-right:8px}
+.msg{display:none;margin-top:10px;font-size:.85rem;color:#8ff0b0;text-align:center;font-weight:800}
+.regra{display:flex;gap:12px;align-items:center;background:rgba(0,0,0,.3);border:2px solid rgba(255,210,31,.5);border-radius:14px;padding:12px;margin-bottom:12px}
+.regra .tx{flex:1;font-weight:800;font-size:.92rem;line-height:1.4;text-transform:uppercase;color:var(--ouro)}
+.regra .pm{flex:0 0 auto;text-align:center;background:linear-gradient(#ffe45c,var(--ouro-esc));color:#3a0020;border-radius:12px;padding:8px 10px;min-width:92px;line-height:1.1}
+.regra .pm b{display:block;font-family:Impact,'Arial Black',sans-serif;font-size:1.5rem}
+.regra .pm span{font-size:.62rem;font-weight:900}
+.regra .pm.tres{background:linear-gradient(#9bf0b9,var(--acerto))}
+footer{text-align:center;color:#ffd7ea;font-size:.74rem;padding:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hero">
+  <div class="bemvindo imp ouro">Bem Vindo</div>
+  <div class="esq"><div class="phone"><div style="font-size:1.6rem">🍀</div><div class="t">Lotinha<br>25 para 19</div><div class="rg"><div>ACERTE 4 GRUPOS FECHADO E 2 DEZENAS EM UM GRUPO E UMA DEZENA EM QUAISQUER GRUPO E TENHA 100% 1 PREMIO</div><div>ACERTE 4 GRUPOS FECHADO E 1 DEZENAS EM CADA GRUPO E UMA FIXA E TENHA 100% 1 PREMIO</div><div>ACERTE 4 GRUPOS FECHADO E 2 DEZENAS EM UM GRUPO E UMA DEZENA FIXA E TENHA 100% 3 PREMIOS</div><div>ACERTE 5 GRUPOS FECHADO E TENHA 100% 3 PREMIOS</div></div></div><div class="saco">💰</div></div>
+  <div class="dir">
+    <div class="pill nome">Marcos Loteria</div>
+    <a class="pill zap" href="https://wa.me/5533999432301" target="_blank" rel="noopener"><i>✆</i>(33) 9.9943-2301</a>
+    <div><div class="vlabel">VALOR DO APLICATIVO</div><div class="vbox imp"><div class="u">Valor Único</div><div class="v ouro">25 Reais</div></div></div>
+  </div>
+  <div class="pill app">Nome do Aplicativo:<b>Lotinha 25 para 19 Trincas em 28 Jogos</b></div>
+</div>
+
+<nav>
+  <button class="on" data-t="grupos">Grupos</button>
+  <button data-t="jogos">Jogos</button>
+  <button data-t="conf">Conferidor</button>
+  <button data-t="copiar">Copiar Jogos</button>
+  <button data-t="regras">Como Ganhar</button>
+</nav>
+
+<section class="view on" id="v-grupos">
+  <div class="card">
+    <h2>Clique para escolher as dezenas</h2>
+    <div class="sub">Toque num quadro (Grupo 1 a 8 ou Dezena Fixa) e clique nas dezenas. Cada grupo recebe 3 dezenas e a fixa recebe 1. Clique numa dezena já escolhida para tirar.</div>
+    <div class="slots" id="slots"></div>
+    <div class="grid" id="g1"></div>
+    <div class="aviso pen" id="aviso"></div>
+    <div class="btns">
+      <button class="btn sec" id="limpar">Limpar tudo</button>
+      <button class="btn" id="gerar" disabled>Gerar os 28 jogos</button>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="v-jogos">
+  <div class="card">
+    <h2>28 jogos gerados</h2>
+    <div class="sub">Cada jogo combina 6 dos 8 grupos (18 dezenas) + a dezena fixa = 19 dezenas.</div>
+    <div style="overflow-x:auto"><table id="tab"></table></div>
+  </div>
+</section>
+
+<section class="view" id="v-conf">
+  <div class="card">
+    <h2>Conferidor</h2>
+    <div class="sub">Clique nas dezenas sorteadas para conferir os 28 jogos.</div>
+    <div class="cfg">
+      <div class="campo"><label>Prêmio por jogo de 15 pontos (R$)</label><input type="number" id="vp" value="600" min="0" step="1"></div>
+      <div class="campo"><label>Valor investido por jogo (R$)</label><input type="number" id="vj" value="1" min="0" step="0.5"></div>
+    </div>
+    <div class="grid" id="g2"></div>
+    <div class="btns"><button class="btn sec" id="limpar2">Limpar seleção</button></div>
+    <div class="resumo">
+      <div class="item"><div class="v" id="r1">0</div><div class="l">Dezenas marcadas</div></div>
+      <div class="item"><div class="v" id="r2">0</div><div class="l">Jogos com 15 pts</div></div>
+      <div class="item"><div class="v" id="r3">R$ 28,00</div><div class="l">Investido (28 jogos)</div></div>
+      <div class="item"><div class="v" id="r4">R$ 0,00</div><div class="l">Prêmio total</div></div>
+      <div class="item"><div class="v" id="r5">R$ 0,00</div><div class="l">Prêmio líquido</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="v-copiar">
+  <div class="card">
+    <h2>Copiar jogos</h2>
+    <div class="sub">Copie os 28 jogos prontos para colar no site da loteria.</div>
+    <div class="lista" id="lista"></div>
+    <div class="btns"><button class="btn" id="copiar">Copiar todos os jogos</button></div>
+    <div class="msg" id="msg">✓ Jogos copiados!</div>
+  </div>
+</section>
+
+<section class="view" id="v-regras">
+  <div class="card">
+    <h2>Como Ganhar</h2>
+        <div class="regra"><div class="tx">ACERTE 4 GRUPOS FECHADO E 2 DEZENAS EM UM GRUPO E UMA DEZENA EM QUAISQUER GRUPO E TENHA 100% 1 PREMIO</div><div class="pm"><span>100% GARANTIDO</span><b>1 PRÊMIO</b></div></div>
+    <div class="regra"><div class="tx">ACERTE 4 GRUPOS FECHADO E 1 DEZENAS EM CADA GRUPO E UMA FIXA E TENHA 100% 1 PREMIO</div><div class="pm"><span>100% GARANTIDO</span><b>1 PRÊMIO</b></div></div>
+    <div class="regra"><div class="tx">ACERTE 4 GRUPOS FECHADO E 2 DEZENAS EM UM GRUPO E UMA DEZENA FIXA E TENHA 100% 3 PREMIOS</div><div class="pm tres"><span>100% GARANTIDO</span><b>3 PRÊMIOS</b></div></div>
+    <div class="regra"><div class="tx">ACERTE 5 GRUPOS FECHADO E TENHA 100% 3 PREMIOS</div><div class="pm tres"><span>100% GARANTIDO</span><b>3 PRÊMIOS</b></div></div>
+  </div>
+</section>
+
+<footer>Uso pessoal — conferência informativa, sem vínculo com a Caixa Econômica Federal.<br>Marcos Loteria · WhatsApp (33) 9.9943-2301</footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const COR=['#ff6b6b','#ff9a3c','#ffd21f','#7ddc6a','#2fd4c4','#5aa9ff','#b58cff','#ff7ac8','#ffffff'];
+const slots=Array.from({length:9},()=>[]),dono={};
+let ativo=0,jogos=[];const marc=new Set();
+const cap=s=>s===8?1:3,nome=s=>s===8?'DEZENA FIXA':'GRUPO '+(s+1);
+const p2=n=>String(n).padStart(2,'0');
+const brl=v=>'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2});
+
+function proximo(a){for(let k=0;k<9;k++){const s=(a+k)%9;if(slots[s].length<cap(s))return s}return -1}
+function clicaDezena(n){
+  if(dono[n]!==undefined){const s=dono[n];slots[s]=slots[s].filter(x=>x!==n);delete dono[n];ativo=s}
+  else{
+    if(slots[ativo].length>=cap(ativo)){const s=proximo(ativo);if(s<0)return;ativo=s}
+    slots[ativo].push(n);dono[n]=ativo;
+    if(slots[ativo].length>=cap(ativo)){const s=proximo(ativo);if(s>=0)ativo=s}
+  }
+  render();
+}
+function render(){
+  $('slots').innerHTML=slots.map((arr,s)=>{
+    let ch='';for(let i=0;i<cap(s);i++)ch+=arr[i]?`<span class="f">${p2(arr[i])}</span>`:'<span></span>';
+    return `<div class="slot${s===8?' fixo':''}${s===ativo?' act':''}" style="--c:${COR[s]}" data-s="${s}"><div class="ti"><i class="dt"></i>${nome(s)}</div><div class="ch" style="--c:${COR[s]}">${ch}</div></div>`}).join('');
+  document.querySelectorAll('.slot').forEach(e=>e.onclick=()=>{ativo=+e.dataset.s;render()});
+  [...$('g1').children].forEach(b=>{const n=+b.dataset.n,s=dono[n];b.classList.toggle('u',s!==undefined);b.style.setProperty('--c',s!==undefined?COR[s]:'');});
+  const tot=Object.keys(dono).length,av=$('aviso');
+  if(tot===25){av.className='aviso ok';av.textContent='Tudo certo! 25 dezenas escolhidas. Dezena fixa: '+p2(slots[8][0])+' (entra em todos os jogos).'}
+  else{av.className='aviso pen';av.textContent=`Escolhidas: ${tot}/25 · Preenchendo agora: ${nome(ativo)}`}
+  $('gerar').disabled=tot!==25;
+}
+for(let i=1;i<=25;i++){const b=document.createElement('button');b.className='n';b.textContent=p2(i);b.dataset.n=i;b.onclick=()=>clicaDezena(i);$('g1').appendChild(b)}
+$('limpar').onclick=()=>{slots.forEach(a=>a.length=0);for(const k in dono)delete dono[k];ativo=0;jogos=[];desenha();render()};
+
+function combos(k){const r=[];(function rec(st,c){if(c.length===k){r.push(c.slice());return}for(let i=st;i<8;i++){c.push(i);rec(i+1,c);c.pop()}})(0,[]);return r}
+$('gerar').onclick=()=>{
+  jogos=combos(6).map((gs,i)=>({n:i+1,dez:[...gs.flatMap(g=>slots[g]),slots[8][0]].sort((a,b)=>a-b)}));
+  desenha();mostra('jogos');
+};
+function desenha(){
+  const t=$('tab');
+  if(!jogos.length){t.innerHTML='<tr><td>Escolha as dezenas e gere os jogos na aba Grupos.</td></tr>';$('lista').textContent='Gere os jogos na aba Grupos para visualizar aqui.'}
+  else{
+    t.innerHTML='<thead><tr><th>Jogo</th><th>Dezenas (19)</th><th>Pontos</th></tr></thead><tbody>'+jogos.map(j=>{
+      const m=j.dez.filter(d=>marc.has(d)).length;
+      return `<tr class="${m===15?'pr':''}"><td class="nj">${p2(j.n)}</td><td>${j.dez.map(d=>`<span class="chip${marc.has(d)?' m':''}" style="background:${COR[dono[d]]}">${p2(d)}</span>`).join('')}</td><td><span class="pt${m===15?' p15':''}">${m} pts</span></td></tr>`}).join('')+'</tbody>';
+    $('lista').innerHTML=jogos.map(j=>`<b>Jogo ${p2(j.n)}:</b>${j.dez.map(p2).join(' ')}`).join('\n');
+  }
+  confere();
+}
+for(let i=1;i<=25;i++){const b=document.createElement('button');b.className='n';b.textContent=p2(i);b.onclick=()=>{if(marc.has(i)){marc.delete(i);b.classList.remove('acerto')}else{marc.add(i);b.classList.add('acerto')}desenha()};$('g2').appendChild(b)}
+function confere(){
+  const vp=+$('vp').value||0,vj=+$('vj').value||0;
+  const q=jogos.filter(j=>j.dez.filter(d=>marc.has(d)).length===15).length;
+  const inv=vj*28,tot=q*vp,liq=tot-inv;
+  $('r1').textContent=marc.size;$('r2').textContent=q;$('r3').textContent=brl(inv);$('r4').textContent=brl(tot);$('r5').textContent=(liq<0?'- ':'')+brl(Math.abs(liq));
+}
+$('vp').oninput=confere;$('vj').oninput=confere;
+$('limpar2').onclick=()=>{marc.clear();[...$('g2').children].forEach(b=>b.classList.remove('acerto'));desenha()};
+
+function ok(){$('msg').style.display='block';setTimeout(()=>$('msg').style.display='none',2200)}
+$('copiar').onclick=()=>{
+  if(!jogos.length){alert('Gere os jogos primeiro na aba Grupos.');return}
+  const txt=jogos.map(j=>j.dez.map(p2).join(' ')).join('\n');
+  const fb=()=>{const ta=document.createElement('textarea');ta.value=txt;ta.style.cssText='position:fixed;top:-1000px';document.body.appendChild(ta);ta.select();let r=false;try{r=document.execCommand('copy')}catch(e){}document.body.removeChild(ta);if(r)ok();else{const g=document.createRange();g.selectNodeContents($('lista'));const s=getSelection();s.removeAllRanges();s.addRange(g);alert('Não foi possível copiar automaticamente. O texto foi selecionado: use Ctrl+C.')}};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok).catch(fb);else fb();
+};
+function mostra(t){document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+t))}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>mostra(b.dataset.t));
+render();desenha();
+</script>
+</body>
+</html>
